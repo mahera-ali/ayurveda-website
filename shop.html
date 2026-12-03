@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Shop Dr. Veda Ayurvedic wellness formulations — Explore Dr. Veda Swarn Malt and Dr. Veda Rudra-Beej Capsules." />
+  <title>Shop Ayurvedic Products — Dr. Veda</title>
+
+  <link rel="icon" type="image/png" sizes="128x128" href="images/favicon.png" />
+  <link rel="apple-touch-icon" href="images/favicon.png" />
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="shop.css" />
+  <link rel="stylesheet" href="account-modal.css" />
+</head>
+
+<body>
+  <!-- ================= 1. ANNOUNCEMENT BAR ================= -->
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <div class="container announcement-inner">
+      <div class="announcement-item">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6"
+          aria-hidden="true">
+          <path d="M10 17c0-5-3.5-8.5-7.5-9.5C3 12 6 15.5 10 17Z" />
+          <path d="M10 17c0-5 3.5-8.5 7.5-9.5C17 12 14 15.5 10 17Z" />
+        </svg>
+        <span>100% Authentic Ayurveda</span>
+      </div>
+      <div class="announcement-item">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"
+          aria-hidden="true">
+          <rect x="2" y="6" width="13" height="10" rx="1.5" />
+          <path d="M15 9h4l3 3v4h-7V9Z" />
+          <circle cx="7" cy="18" r="2" />
+          <circle cx="18" cy="18" r="2" />
+        </svg>
+        <span>Free Shipping on Orders Above ₹999</span>
+      </div>
+      <div class="announcement-item">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"
+          aria-hidden="true">
+          <path d="M6 4v5a4 4 0 0 0 8 0V4" />
+          <path d="M10 13v3a4 4 0 0 0 8 0v-2" />
+          <circle cx="18" cy="12" r="2" />
+        </svg>
+        <span>Expert Ayurvedic Consultation</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= 2. HEADER & NAVIGATION ================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="index.html#home" class="brand-logo" aria-label="Dr. Veda Home">
+        <img src="images/dr-veda-logo.png" alt="Dr. Veda" class="brand-logo-img" />
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html#home" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="shop.html" class="nav-link active" aria-current="page">Shop</a></li>
+          <li class="nav-item"><a href="index.html#reviews" class="nav-link">Reviews</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="header-search-box">
+          <svg class="header-search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input type="search" id="headerSearchInput" class="header-search-input" placeholder="Search for products..."
+            aria-label="Search for products" autocomplete="off" />
+          <div class="header-search-results" id="headerSearchResults" hidden></div>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn mobile-search-btn" id="searchToggleBtn" aria-label="Search products">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <path d="M20 20L16.5 16.5"></path>
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn" id="accountBtn" aria-label="Account">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4.5 20c0-3.5 3.4-6 7.5-6s7.5 2.5 7.5 6"></path>
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn" id="cartBtn" aria-label="Open shopping cart">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="20" r="1.4"></circle>
+              <circle cx="18" cy="20" r="1.4"></circle>
+              <path d="M2.5 3.5h2.7l2.2 11.2a1.2 1.2 0 0 0 1.2 1h9.6a1.2 1.2 0 0 0 1.2-.9l1.6-7.3H6.2"></path>
+            </svg>
+            <span class="icon-badge" id="cartBadge">0</span>
+          </button>
+
+          <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false"
+            aria-controls="mobileNav">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="index.html#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="shop.html" class="mobile-nav-link">Shop</a></li>
+        <li><a href="index.html#reviews" class="mobile-nav-link">Reviews</a></li>
+        <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+        <li><a href="contact.html" class="mobile-nav-link">Contact Us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="shop-main">
+    <!-- ================= 3. SHOP HERO SECTION ================= -->
+    <section class="shop-hero" aria-label="Shop Collection">
+      <div class="shop-hero-scrim" aria-hidden="true"></div>
+
+      <div class="container shop-hero-inner">
+        <div class="shop-hero-copy">
+          <span class="shop-hero-badge">
+            <svg viewBox="0 0 24 20" width="15" height="13" fill="#28552B" aria-hidden="true">
+              <path d="M12 18c0-5-3.5-8.5-7.5-9.5C5 13 8 16.5 12 18Z" />
+              <path d="M12 18c0-5 3.5-8.5 7.5-9.5C19 13 16 16.5 12 18Z" />
+            </svg>
+            <span>Explore Our Collection</span>
+          </span>
+
+          <h1 class="shop-hero-title">Natural Wellness,<br />Rooted in Ayurveda</h1>
+          <p class="shop-hero-desc">
+            Discover carefully crafted Ayurvedic formulations for your everyday wellness.
+          </p>
+          <div class="shop-hero-gold-rule" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <div class="shop-hero-mobile-visual" aria-hidden="true">
+        <img src="images/shop-hero-bg.jpg" alt="" />
+      </div>
+    </section>
+
+    <!-- ================= 4. BREADCRUMB ================= -->
+    <div class="shop-breadcrumb-wrap">
+      <div class="container">
+        <nav class="shop-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" class="shop-breadcrumb-link">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 10.5 12 3l9 7.5"></path>
+              <path d="M5 9.5V20h5.5v-5.5h3V20H19V9.5"></path>
+            </svg>
+            <span>Home</span>
+          </a>
+          <span class="shop-breadcrumb-sep" aria-hidden="true">&gt;</span>
+          <span class="shop-breadcrumb-current" aria-current="page">Shop</span>
+        </nav>
+      </div>
+    </div>
+
+    <!-- ================= 5. PRODUCTS SECTION & 9. TRUST STRIP ================= -->
+    <section class="shop-products-section" id="shopProductsSection" aria-label="Our Ayurvedic Products">
+      <svg class="shop-side-leaf shop-side-leaf--left" viewBox="0 0 130 140" width="120" height="130" fill="none"
+        aria-hidden="true">
+        <path d="M12 108c32-24 62-42 98-52" stroke="#9BB793" stroke-width="1.8" stroke-linecap="round" />
+        <path d="M24 88c8-24 26-38 50-38-8 24-26 38-50 38Z" fill="#AFC9A7" />
+        <path d="M62 66c10-22 28-34 52-32-10 22-28 34-52 32Z" fill="#9BB793" />
+      </svg>
+
+      <svg class="shop-side-leaf shop-side-leaf--right" viewBox="0 0 130 140" width="120" height="130" fill="none"
+        aria-hidden="true">
+        <path d="M118 108c-32-24-62-42-98-52" stroke="#9BB793" stroke-width="1.8" stroke-linecap="round" />
+        <path d="M106 88c-8-24-26-38-50-38 8 24 26 38 50 38Z" fill="#AFC9A7" />
+        <path d="M68 66c-10-22-28-34-52-32 10 22 28 34 52 32Z" fill="#9BB793" />
+      </svg>
+
+      <div class="container">
+        <div class="shop-section-header">
+          <div class="shop-header-ornament" aria-hidden="true">
+            <span class="shop-ornament-line"></span>
+            <svg viewBox="0 0 24 20" width="20" height="16" fill="#28552B">
+              <path d="M12 18c0-5-3.5-8.5-7.5-9.5C5 13 8 16.5 12 18Z" />
+              <path d="M12 18c0-5 3.5-8.5 7.5-9.5C19 13 16 16.5 12 18Z" />
+              <path d="M12 17c-1-4.8-1-9.2 0-14 1 4.8 1 9.2 0 14Z" fill="#183D23" />
+            </svg>
+            <span class="shop-ornament-line"></span>
+          </div>
+          <h2 class="shop-section-title">Our Ayurvedic Products</h2>
+          <p class="shop-section-sub">Explore our carefully selected wellness formulations.</p>
+        </div>
+
+        <div class="shop-controls-bar">
+          <div class="shop-search-wrap">
+            <svg class="shop-search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="M20 20l-3.5-3.5"></path>
+            </svg>
+            <input type="search" id="shopSearchInput" class="shop-search-input" placeholder="Search Products"
+              aria-label="Search Ayurvedic products" autocomplete="off" />
+            <button type="button" id="shopSearchClear" class="shop-search-clear" aria-label="Clear search"
+              hidden>&times;</button>
+          </div>
+
+          <div class="shop-sort-wrap">
+            <label for="shopSortSelect" class="shop-sort-label">Sort by:</label>
+            <div class="shop-select-box">
+              <select id="shopSortSelect" class="shop-sort-select" aria-label="Sort products">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="shop-products-grid" id="shopProductsGrid"></div>
+
+        <!-- 9. Trust Benefits Strip -->
+        <div class="shop-trust-strip" role="region" aria-label="Store Quality Commitments">
+          <div class="shop-trust-item">
+            <span class="shop-trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="13" height="10" rx="1.5"></rect>
+                <path d="M15 10h4l3 3v4h-7v-7Z"></path>
+                <circle cx="7" cy="18.5" r="1.5"></circle>
+                <circle cx="18" cy="18.5" r="1.5"></circle>
+              </svg>
+            </span>
+            <span>Secure Packaging</span>
+          </div>
+
+          <div class="shop-trust-item">
+            <span class="shop-trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </span>
+            <span>Quality Ingredients</span>
+          </div>
+
+          <div class="shop-trust-item">
+            <span class="shop-trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 5 6v6c0 4.5 3 8.1 7 9 4-.9 7-4.5 7-9V6l-7-3z"></path>
+                <path d="m9.5 12 1.8 1.8 3.4-3.6"></path>
+              </svg>
+            </span>
+            <span>Trusted Formulations</span>
+          </div>
+
+          <div class="shop-trust-item">
+            <span class="shop-trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 13v-1a8 8 0 0 1 16 0v1"></path>
+                <path d="M4 14a2 2 0 0 0 2 2h1v-5H6a2 2 0 0 0-2 2v1Z"></path>
+                <path d="M20 14a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2v1Z"></path>
+                <path d="M18 16v1a3 3 0 0 1-3 3h-3"></path>
+              </svg>
+            </span>
+            <span>Customer Support</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. PROMOTIONAL BANNER ================= -->
+    <section class="shop-promo-section" aria-label="Discover Ayurveda">
+      <div class="container">
+        <div class="shop-promo-banner">
+          <div class="shop-promo-media">
+            <img src="images/about-herbs.jpg"
+              alt="Ayurvedic herbs including ashwagandha roots, turmeric, tulsi leaves, cardamom, and stone mortar" />
+          </div>
+          <div class="shop-promo-content">
+            <h2 class="shop-promo-title">Discover the Power of Ayurveda</h2>
+            <p class="shop-promo-desc">
+              Explore our complete range of Ayurvedic wellness products.
+            </p>
+            <button type="button" class="btn shop-promo-cta" id="exploreProductsBtn">
+              <span>Explore Products</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= 11. DARK GREEN FOOTER ================= -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html#top" class="brand-logo footer-logo" aria-label="Dr. Veda">
+            <span class="footer-brand-badge">
+              <img src="images/dr-veda-logo.png" alt="Dr. Veda" class="footer-logo-img" />
+            </span>
+          </a>
+          <p class="footer-tagline">
+            A trusted Ayurvedic brand bringing the wisdom of nature for a healthier, balanced life.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="index.html#reviews">Customer Reviews</a></li>
+            <li><a href="index.html#consultation">Consult Experts</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Help &amp; Support</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:care@drveda.com">Contact Us</a></li>
+            <li><a href="index.html#consultation">FAQs</a></li>
+            <li><a href="#shopProductsSection">Shipping &amp; Delivery</a></li>
+            <li><a href="#shopProductsSection">Returns &amp; Refunds</a></li>
+            <li><a href="#footer">Track Order</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">About Us</h3>
+          <ul class="footer-links">
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="index.html#consultation">Our Experts</a></li>
+            <li><a href="index.html#about">Ayurvedic Philosophy</a></li>
+            <li><a href="#footer">Careers</a></li>
+          </ul>
+          <h3 class="footer-heading footer-social-heading">Stay Connected</h3>
+          <div class="social-links">
+            <a href="#footer" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+              </svg>
+            </a>
+            <a href="#footer" class="social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2.5" y="5.5" width="19" height="13" rx="3.5"></rect>
+                <polygon points="10 9.5 15.5 12 10 14.5" fill="currentColor" stroke="none"></polygon>
+              </svg>
+            </a>
+            <a href="#footer" class="social-icon" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Dr. Veda. All Rights Reserved.</p>
+        <div class="legal-links">
+          <a href="#footer">Privacy Policy</a>
+          <span>|</span>
+          <a href="#footer">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE MODALS & DRAWERS ================= -->
+  <div class="modal-backdrop" id="productModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close product details">&times;</button>
+      <div class="product-modal-grid">
+        <div class="product-modal-media">
+          <img id="productModalImg" src="" alt="" />
+        </div>
+        <div class="product-modal-body">
+          <h3 id="productModalTitle" class="product-modal-title"></h3>
+          <div class="product-pricing">
+            <span class="price-current" id="productModalPrice"></span>
+            <span class="price-original" id="productModalOriginal"></span>
+            <span class="price-discount" id="productModalDiscount"></span>
+          </div>
+          <p id="productModalDesc" class="product-modal-desc"></p>
+          <ul id="productModalHighlights" class="product-modal-list"></ul>
+          <div class="modal-qty-row">
+            <span class="modal-qty-label">Quantity</span>
+            <div class="qty-control">
+              <button type="button" class="qty-btn" id="modalQtyMinus" aria-label="Decrease quantity">&minus;</button>
+              <span class="qty-value" id="modalQtyValue">1</span>
+              <button type="button" class="qty-btn" id="modalQtyPlus" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+          <button type="button" class="btn btn-primary full-width-btn" id="modalAddToCartBtn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="searchModal" hidden>
+    <div class="modal-card modal-card--compact" role="dialog" aria-modal="true" aria-labelledby="searchModalTitle">
+      <div class="modal-header">
+        <h3 id="searchModalTitle" class="modal-title">Search Products</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close search">&times;</button>
+      </div>
+      <div class="search-form-row">
+        <input type="search" id="searchInput" class="form-input" placeholder="Search Swarn Malt, Rudra-Beej..."
+          aria-label="Search Ayurvedic formulations" />
+      </div>
+      <div id="searchResults" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Customer Account Modal (Signup & Sign In) -->
+  <div class="modal-backdrop" id="accountModal" hidden>
+    <div class="account-modal-card" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+      <button type="button" class="account-modal-close" data-close-modal aria-label="Close account modal">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+
+      <div id="accountSignupView">
+        <div class="account-modal-header">
+          <img src="images/dr-veda-logo.png" alt="Dr. Veda" class="account-brand-logo" />
+          <div class="account-gold-rule" aria-hidden="true"></div>
+          <h3 id="accountModalTitle" class="account-modal-title">Create Your Account</h3>
+          <p class="account-modal-subtitle">Join Dr. Veda and explore our authentic Ayurvedic wellness products.</p>
+        </div>
+
+        <form id="accountSignupForm" class="account-form-stack" novalidate>
+          <div class="account-field-group">
+            <label class="account-sr-only" for="signupFullName">Full Name</label>
+            <div class="account-input-box">
+              <span class="account-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="8" r="4"></circle>
+                  <path d="M5 20a7 7 0 0 1 14 0"></path>
+                </svg>
+              </span>
+              <input type="text" id="signupFullName" name="fullName" class="account-field-input account-field-input--plain-right"
+                placeholder="Full Name" autocomplete="name" required />
+            </div>
+            <p class="account-field-error" hidden></p>
+          </div>
+
+          <div class="account-field-group">
+            <label class="account-sr-only" for="signupEmail">Email Address</label>
+            <div class="account-input-box">
+              <span class="account-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+              </span>
+              <input type="email" id="signupEmail" name="email" class="account-field-input account-field-input--plain-right"
+                placeholder="Email Address" autocomplete="email" required />
+            </div>
+            <p class="account-field-error" hidden></p>
+          </div>
+
+          <div class="account-field-group">
+            <label class="account-sr-only" for="signupMobile">Mobile Number</label>
+            <div class="account-input-box">
+              <span class="account-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </span>
+              <input type="tel" id="signupMobile" name="mobile" class="account-field-input account-field-input--plain-right"
+                placeholder="Mobile Number" autocomplete="tel" required />
+            </div>
+            <p class="account-field-error" hidden></p>
+          </div>
+
+          <div class="account-field-group">
+            <label class="account-sr-only" for="signupPassword">Password</label>
+            <div class="account-input-box">
+              <span class="account-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                </svg>
+              </span>
+              <input type="password" id="signupPassword" name="password" class="account-field-input"
+                placeholder="Password" autocomplete="new-password" required />
+              <button type="button" class="account-password-toggle" data-toggle-password="signupPassword"
+                aria-label="Show password" aria-pressed="false">
+                <svg data-eye-off viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                  <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                </svg>
+                <svg data-eye-on hidden viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <p class="account-field-error" hidden></p>
+          </div>
+
+          <div class="account-field-group">
+            <label class="account-sr-only" for="signupConfirmPassword">Confirm Password</label>
+            <div class="account-input-box">
+              <span class="account-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                </svg>
+              </span>
+              <input type="password" id="signupConfirmPassword" name="confirmPassword" class="account-field-input"
+                placeholder="Confirm Password" autocomplete="new-password" required />
+              <button type="button" class="account-password-toggle" data-toggle-password="signupConfirmPassword"
+                aria-label="Show password" aria-pressed="false">
+                <svg data-eye-off viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                  <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                </svg>
+                <svg data-eye-on hidden viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+            <p class="account-field-error" hidden></p>
+          </div>
+
+          <button type="submit" class="account-primary-btn" id="signupSubmitBtn">
+            <span>Create Account</span>
+            <span class="account-btn-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+        </form>
+
+        <div class="account-divider" role="separator"><span>or sign up with</span></div>
+
+        <button type="button" class="account-google-btn" id="googleSignupBtn">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path fill="#4285F4"
+              d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+            <path fill="#34A853"
+              d="M12 24c3.3 0 6.08-1.09 8.1-2.96l-3.88-3.05c-1.1.74-2.5 1.18-4.22 1.18-3.24 0-5.99-2.19-6.97-5.14H1.03v3.14C3.05 21.18 7.21 24 12 24Z" />
+            <path fill="#FBBC05"
+              d="M5.03 14.03A7.2 7.2 0 0 1 4.65 12c0-.7.13-1.38.38-2.03V6.83H1.03A11.98 11.98 0 0 0 0 12c0 1.94.46 3.77 1.03 5.17l4-3.14Z" />
+            <path fill="#EA4335"
+              d="M12 4.83c1.8 0 3.41.62 4.68 1.84l3.5-3.5C18.07 1.19 15.3 0 12 0 7.21 0 3.05 2.82 1.03 6.83l4 3.14C6.01 7.02 8.76 4.83 12 4.83Z" />
+          </svg>
+          <span>Continue with Google</span>
+        </button>
+
+        <div class="account-consent-wrap">
+          <label class="account-consent-label" for="signupTerms">
+            <input type="checkbox" id="signupTerms" class="account-checkbox" required />
+            <span>
+              I agree to the <a href="#footer" class="account-policy-link" data-policy-type="privacy">Privacy Policy</a>
+              and <a href="#footer" class="account-policy-link" data-policy-type="terms">Terms &amp; Conditions.</a>
+            </span>
+          </label>
+
+          <div id="accountPolicyBox" class="account-policy-box" hidden>
+            <div class="account-policy-box-head">
+              <span id="accountPolicyTitle"></span>
+              <button type="button" class="account-policy-close" id="accountPolicyClose"
+                aria-label="Close policy details">&times;</button>
+            </div>
+            <p id="accountPolicyText"></p>
+          </div>
+        </div>
+
+        <p id="signupFeedback" class="account-status-banner" aria-live="polite" hidden></p>
+
+        <p class="account-switch-prompt">
+          Already have an account?
+          <button type="button" class="account-switch-btn" id="switchToSigninBtn">Sign In</button>
+        </p>
+      </div>
+
+      <div id="accountSigninView" hidden>
+        <div class="account-modal-header">
+          <img src="images/dr-veda-logo.png" alt="Dr. Veda" class="account-brand-logo" />
+          <div class="account-gold-rule" aria-hidden="true"></div>
+          <h3 class="account-modal-title">Sign In</h3>
+          <p class="account-modal-subtitle">Welcome back to Dr. Veda. Sign in to access your wellness account.</p>
+        </div>
+
+        <form id="accountForm" class="account-form-stack">
+          <div class="account-field-group">
+            <label class="account-sr-only" for="accountEmail">Email address</label>
+            <div class="account-input-box">
+              <span class="account-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+              </span>
+              <input type="email" id="accountEmail" class="account-field-input account-field-input--plain-right"
+                placeholder="Email Address" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="account-field-group">
+            <label class="account-sr-only" for="accountPassword">Password</label>
+            <div class="account-input-box">
+              <span class="account-field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                </svg>
+              </span>
+              <input type="password" id="accountPassword" class="account-field-input"
+                placeholder="Password" autocomplete="current-password" required />
+              <button type="button" class="account-password-toggle" data-toggle-password="accountPassword"
+                aria-label="Show password" aria-pressed="false">
+                <svg data-eye-off viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                  <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                  <line x1="1" y1="1" x2="23" y2="23"></line>
+                </svg>
+                <svg data-eye-on hidden viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <button type="submit" class="account-primary-btn">
+            <span>Sign In</span>
+            <span class="account-btn-arrow" aria-hidden="true">&rarr;</span>
+          </button>
+          <p class="form-note" id="accountFeedback" aria-live="polite"></p>
+        </form>
+
+        <p class="account-switch-prompt">
+          Don&rsquo;t have an account?
+          <button type="button" class="account-switch-btn" id="switchToSignupBtn">Create Account</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="cartDrawer" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="cart-drawer-header">
+        <h3 id="cartDrawerTitle" class="modal-title">Your Cart</h3>
+        <button type="button" class="modal-close" id="closeCartBtn" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-drawer-body" id="cartItemsContainer"></div>
+      <div class="cart-drawer-footer" id="cartFooter">
+        <div class="cart-subtotal-row">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">₹0</strong>
+        </div>
+        <button type="button" class="btn btn-primary full-width-btn" id="checkoutBtn">Proceed to Checkout
+          &rarr;</button>
+        <p class="form-note" id="checkoutFeedback" aria-live="polite"></p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="shop.js"></script>
+  <script src="account-modal.js"></script>
+</body>
+
+</html>
